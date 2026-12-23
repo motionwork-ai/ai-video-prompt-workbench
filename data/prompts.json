@@ -1,0 +1,386 @@
+[
+  {
+    "id": "product-orbit-01",
+    "title": "360° Hero Product Orbit",
+    "category": "Product",
+    "useCase": "E-commerce launch",
+    "duration": "10s",
+    "aspect": "9:16",
+    "tags": [
+      "product",
+      "orbit",
+      "studio"
+    ],
+    "prompt": "A matte ceramic travel mug rotates slowly on a seamless warm-gray studio background, soft window light sweeping across its surface, tiny water droplets catching highlights, camera begins in a tight close-up and pulls back to reveal the full silhouette, premium commercial product film, crisp reflections, calm confident mood, no text, no logo, no hands.",
+    "negative": "warped product, extra objects, readable text, logo, flicker, distorted reflections",
+    "tip": "Replace the mug with your product and keep one material adjective plus one lighting cue."
+  },
+  {
+    "id": "product-unbox-02",
+    "title": "Hands-Free Unboxing Reveal",
+    "category": "Product",
+    "useCase": "Social ad hook",
+    "duration": "8s",
+    "aspect": "9:16",
+    "tags": [
+      "unboxing",
+      "reveal",
+      "advertising"
+    ],
+    "prompt": "A plain kraft box sits on a sunlit desk, its lid lifts by itself in a smooth stop-motion rhythm, tissue paper unfolds, and a compact wireless earbud case rises into frame with a gentle bounce, shallow depth of field, playful premium advertising style, clean background, no people, no readable text.",
+    "negative": "human hands, brand logo, clutter, jitter, melted edges",
+    "tip": "Works well as the first three seconds of a vertical product ad."
+  },
+  {
+    "id": "food-steam-03",
+    "title": "Steam Over Handmade Noodles",
+    "category": "Food",
+    "useCase": "Restaurant short",
+    "duration": "12s",
+    "aspect": "9:16",
+    "tags": [
+      "food",
+      "steam",
+      "close-up"
+    ],
+    "prompt": "Fresh handmade noodles are lifted from a dark ceramic bowl with wooden chopsticks, steam curling through warm side light, chili oil glistening on each strand, slow push-in from medium close-up to extreme close-up, rich appetizing color, quiet neighborhood restaurant atmosphere, photorealistic food cinematography.",
+    "negative": "plastic food, oversaturated color, extra chopsticks, blurry steam, text",
+    "tip": "Ask for one hero motion only; steam plus lift is enough."
+  },
+  {
+    "id": "food-market-04",
+    "title": "Morning Market Colors",
+    "category": "Food",
+    "useCase": "Local business story",
+    "duration": "15s",
+    "aspect": "16:9",
+    "tags": [
+      "market",
+      "documentary",
+      "color"
+    ],
+    "prompt": "Early morning at an open-air food market, vendors arrange oranges, leafy greens, and fresh bread while soft golden light cuts through light mist, camera glides at waist height past the stalls, natural smiles and small gestures, documentary realism, rich but believable color, no staged posing.",
+    "negative": "tourist advertisement look, distorted faces, floating objects, readable signs",
+    "tip": "Useful for local-life channels and restaurant brand films."
+  },
+  {
+    "id": "travel-alley-05",
+    "title": "Rainy Old Alley Walk",
+    "category": "Travel",
+    "useCase": "City mood film",
+    "duration": "15s",
+    "aspect": "9:16",
+    "tags": [
+      "city",
+      "rain",
+      "walking"
+    ],
+    "prompt": "A lone traveler with a clear umbrella walks through a narrow old-town alley after rain, wet stone reflecting warm shop lights, camera follows from behind at a steady walking pace, occasional droplets fall from tiled roofs, cinematic teal and amber palette, peaceful and slightly nostalgic.",
+    "negative": "crowds, modern billboards, readable text, warped umbrella, fast cuts",
+    "tip": "Keep the camera behind the subject when face consistency matters."
+  },
+  {
+    "id": "travel-train-06",
+    "title": "Window Seat Journey",
+    "category": "Travel",
+    "useCase": "Travel transition",
+    "duration": "10s",
+    "aspect": "16:9",
+    "tags": [
+      "train",
+      "landscape",
+      "transition"
+    ],
+    "prompt": "View from a train window as green hills, a river bend, and small villages slide past in soft afternoon light, faint reflection of a traveler holding a paper map, gentle camera sway matching the train rhythm, calm cinematic travel film, natural color, no text overlays.",
+    "negative": "impossible geography, shaking camera, distorted reflection, subtitles",
+    "tip": "A clean bridge shot between two destination scenes."
+  },
+  {
+    "id": "drama-teahouse-07",
+    "title": "Teahouse Misunderstanding",
+    "category": "Drama",
+    "useCase": "Two-person dialogue",
+    "duration": "15s",
+    "aspect": "9:16",
+    "tags": [
+      "dialogue",
+      "comedy",
+      "interior"
+    ],
+    "prompt": "Inside a cozy old teahouse, a middle-aged man proudly shows a tiny antique teapot to his skeptical friend, the friend leans in, squints, then bursts out laughing when the lid pops open and releases a puff of steam, alternating close-ups with clear eyelines, warm practical light, natural comic timing, realistic performances.",
+    "negative": "extra people, mismatched eyelines, lip-sync drift, cartoon expression, subtitles",
+    "tip": "Write dialogue separately and keep each speaking turn under eight seconds."
+  },
+  {
+    "id": "drama-letter-08",
+    "title": "The Unsent Letter",
+    "category": "Drama",
+    "useCase": "Emotional short",
+    "duration": "15s",
+    "aspect": "16:9",
+    "tags": [
+      "emotion",
+      "letter",
+      "quiet"
+    ],
+    "prompt": "An elderly woman sits by a bright window and opens a faded envelope she has kept for decades, her hands tremble slightly, she smiles through tears as sunlight moves across the table, slow dolly-in, restrained performance, soft film grain, intimate family drama, no readable handwriting.",
+    "negative": "melodramatic crying, readable letter text, young hands, harsh lighting",
+    "tip": "Emotion reads better when the action stays small and specific."
+  },
+  {
+    "id": "dance-street-09",
+    "title": "Street Dance Energy Burst",
+    "category": "Dance",
+    "useCase": "Vertical performance",
+    "duration": "12s",
+    "aspect": "9:16",
+    "tags": [
+      "dance",
+      "street",
+      "energy"
+    ],
+    "prompt": "A young dancer in a red jacket performs sharp popping and locking moves in a colorful city plaza, full body always visible, camera orbits halfway around her while keeping the beat, sneakers squeak on stone, late afternoon sunlight, joyful confident expression, dynamic but readable choreography.",
+    "negative": "frozen poses, cropped feet, extra limbs, face morphing, slow motion",
+    "tip": "Say full body always visible if footwork matters."
+  },
+  {
+    "id": "dance-fan-10",
+    "title": "Fan Dance in a Courtyard",
+    "category": "Dance",
+    "useCase": "Cultural performance",
+    "duration": "15s",
+    "aspect": "16:9",
+    "tags": [
+      "traditional",
+      "fan",
+      "courtyard"
+    ],
+    "prompt": "A dancer in flowing pale-green Hanfu performs an elegant fan dance in a quiet courtyard, sleeves and fan opening in wide arcs, petals drifting through soft morning light, camera tracks sideways in one smooth movement, graceful turns, serene expression, cinematic cultural performance.",
+    "negative": "stiff posing, tangled sleeves, extra fans, modern props, distorted hands",
+    "tip": "One continuous camera move preserves the dance line."
+  },
+  {
+    "id": "tutorial-phone-11",
+    "title": "Phone Photo Tip Demo",
+    "category": "Tutorial",
+    "useCase": "Creator education",
+    "duration": "12s",
+    "aspect": "9:16",
+    "tags": [
+      "tutorial",
+      "phone",
+      "creator"
+    ],
+    "prompt": "A creator stands beside a bright window and demonstrates how moving a coffee cup two steps toward the light improves a phone photo, split attention between her friendly explanation and the cup, clean home-studio background, natural gestures, clear visual before-and-after without on-screen text.",
+    "negative": "readable phone UI, subtitles, cluttered desk, robotic gestures",
+    "tip": "Show the change physically instead of relying on generated UI text."
+  },
+  {
+    "id": "tutorial-desk-12",
+    "title": "Five-Minute Desk Reset",
+    "category": "Tutorial",
+    "useCase": "Lifestyle how-to",
+    "duration": "15s",
+    "aspect": "9:16",
+    "tags": [
+      "desk",
+      "organization",
+      "timelapse"
+    ],
+    "prompt": "A cluttered creator desk transforms step by step into a calm workspace, cables disappear into a tray, notebook and mug align neatly, plant moves into window light, satisfying top-down timelapse with smooth object motion, bright natural color, no people, no readable labels.",
+    "negative": "objects teleporting randomly, warped notebook, text, messy final frame",
+    "tip": "List the final desk objects so the ending frame stays stable."
+  },
+  {
+    "id": "product-skincare-13",
+    "title": "Gel Texture Macro",
+    "category": "Product",
+    "useCase": "Beauty product",
+    "duration": "8s",
+    "aspect": "9:16",
+    "tags": [
+      "beauty",
+      "macro",
+      "texture"
+    ],
+    "prompt": "Extreme macro of translucent blue skincare gel swirling in a glass jar, a clean spatula lifts a glossy ribbon of gel, tiny bubbles rise slowly, cool studio light with soft caustics, luxurious minimal beauty film, no skin, no text, no logo.",
+    "negative": "dirty texture, plastic look, bubbles popping violently, readable label",
+    "tip": "Texture shots avoid hand and face consistency problems."
+  },
+  {
+    "id": "travel-night-14",
+    "title": "Riverside Night Lights",
+    "category": "Travel",
+    "useCase": "City promo",
+    "duration": "15s",
+    "aspect": "16:9",
+    "tags": [
+      "night",
+      "river",
+      "city"
+    ],
+    "prompt": "A riverside promenade at blue hour, families stroll beneath warm street lamps, a small tour boat passes with lights reflecting on calm water, camera rises slowly from eye level to a wide city view, gentle breeze in willow branches, cinematic tourism film, believable scale.",
+    "negative": "oversaturated neon, warped skyline, crowd duplication, readable signs",
+    "tip": "Blue hour gives contrast without losing shadow detail."
+  },
+  {
+    "id": "drama-shop-15",
+    "title": "Last Customer of the Day",
+    "category": "Drama",
+    "useCase": "Micro story",
+    "duration": "15s",
+    "aspect": "9:16",
+    "tags": [
+      "shop",
+      "kindness",
+      "story"
+    ],
+    "prompt": "A tired bakery owner begins closing her small shop when a soaked delivery rider knocks softly on the glass door, she pauses, smiles, and hands him the last warm bun in a paper bag, rain visible outside, warm interior light, quiet kindness, realistic acting, no subtitles.",
+    "negative": "exaggerated sadness, extra customers, readable signage, distorted hands",
+    "tip": "A complete micro-story needs one obstacle and one kind decision."
+  },
+  {
+    "id": "food-coffee-16",
+    "title": "Slow Coffee Pour",
+    "category": "Food",
+    "useCase": "Cafe brand film",
+    "duration": "10s",
+    "aspect": "9:16",
+    "tags": [
+      "coffee",
+      "pour",
+      "cafe"
+    ],
+    "prompt": "Hot water spirals from a matte black kettle into a paper coffee filter, grounds bloom and release fine bubbles, steam rises through morning window light, camera slowly arcs around the dripper, calm artisan cafe mood, photorealistic detail, no text.",
+    "negative": "spilling water, warped kettle, foam overflow, harsh contrast",
+    "tip": "The bloom is the visual event; do not add extra actions."
+  },
+  {
+    "id": "dance-duet-17",
+    "title": "Rooftop Duet at Sunset",
+    "category": "Dance",
+    "useCase": "Music short",
+    "duration": "15s",
+    "aspect": "16:9",
+    "tags": [
+      "duet",
+      "rooftop",
+      "sunset"
+    ],
+    "prompt": "Two dancers perform a synchronized contemporary duet on a city rooftop at sunset, mirrored turns and a gentle lift, wide shot keeping both full bodies in frame, wind moving their loose shirts, warm rim light, emotional but controlled movement, no audience.",
+    "negative": "unsafe lift, merged bodies, cropped feet, face swapping, frozen poses",
+    "tip": "Mirrored choreography is easier for models than complex partnering."
+  },
+  {
+    "id": "tutorial-light-18",
+    "title": "One-Light Portrait Setup",
+    "category": "Tutorial",
+    "useCase": "Photography lesson",
+    "duration": "12s",
+    "aspect": "16:9",
+    "tags": [
+      "lighting",
+      "portrait",
+      "lesson"
+    ],
+    "prompt": "A photography teacher moves one softbox from front light to side light while a seated model stays still, shadows on the model's face change clearly from flat to sculpted, simple studio background, calm explanatory gestures, educational video style, no readable equipment labels.",
+    "negative": "changing model identity, extra lights appearing, text overlay, distorted hands",
+    "tip": "Keep the model still so the lighting change is the lesson."
+  },
+  {
+    "id": "product-shoes-19",
+    "title": "Sneaker Launch Sprint",
+    "category": "Product",
+    "useCase": "Sport ad",
+    "duration": "10s",
+    "aspect": "9:16",
+    "tags": [
+      "shoes",
+      "sport",
+      "motion"
+    ],
+    "prompt": "A bright running shoe lands on wet pavement in dramatic slow motion, droplets burst outward, camera tracks low beside the shoe as the runner accelerates through morning city light, only legs visible, powerful stride, crisp fabric and sole detail, no logo, no text.",
+    "negative": "full body morphing, extra feet, logo, sliding shoe, blurry sole",
+    "tip": "Legs-only framing keeps identity and outfit consistency simple."
+  },
+  {
+    "id": "travel-mountain-20",
+    "title": "Cloud Sea Sunrise",
+    "category": "Travel",
+    "useCase": "Nature opener",
+    "duration": "15s",
+    "aspect": "16:9",
+    "tags": [
+      "mountain",
+      "sunrise",
+      "nature"
+    ],
+    "prompt": "Sunrise breaks over a sea of clouds between dark mountain ridges, a lone hiker stands small on a rocky viewpoint, clouds drift slowly below, camera pushes forward through cool mist into warm light, epic scale, natural color, peaceful awe.",
+    "negative": "cartoon clouds, duplicated hiker, oversharpened rocks, text",
+    "tip": "A tiny human figure gives the landscape scale."
+  },
+  {
+    "id": "drama-grandma-21",
+    "title": "Grandma Learns Video Call",
+    "category": "Drama",
+    "useCase": "Family comedy",
+    "duration": "15s",
+    "aspect": "9:16",
+    "tags": [
+      "family",
+      "comedy",
+      "phone"
+    ],
+    "prompt": "A cheerful grandmother holds a smartphone too close to her face during a video call, her granddaughter laughs off-screen and gestures for her to move it back, grandma finally frames herself perfectly and waves with pride, bright living room, warm family comedy, no readable phone UI.",
+    "negative": "readable chat text, distorted phone, extra people, exaggerated expressions",
+    "tip": "Physical comedy survives even when generated dialogue is imperfect."
+  },
+  {
+    "id": "food-bakery-22",
+    "title": "Bread Oven Reveal",
+    "category": "Food",
+    "useCase": "Bakery ad",
+    "duration": "10s",
+    "aspect": "9:16",
+    "tags": [
+      "bread",
+      "bakery",
+      "reveal"
+    ],
+    "prompt": "A bakery oven door opens to reveal golden loaves with crackling crusts, flour dust floating in warm light, a baker slides one loaf onto a wooden board, steam and crisp texture in close-up, cozy artisan bakery, photorealistic, no readable labels.",
+    "negative": "burnt bread, warped oven, extra hands, plastic crust",
+    "tip": "End on the crust close-up for a satisfying final frame."
+  },
+  {
+    "id": "tutorial-prompt-23",
+    "title": "From Sketch to Scene",
+    "category": "Tutorial",
+    "useCase": "AI workflow demo",
+    "duration": "15s",
+    "aspect": "16:9",
+    "tags": [
+      "workflow",
+      "sketch",
+      "creator"
+    ],
+    "prompt": "A creator's simple pencil storyboard on a desk gradually transforms into a colorful miniature film set with tiny lights and a camera crane, hands adjust one paper character, playful stop-motion style, clear cause and effect, bright studio light, no readable notes.",
+    "negative": "random objects, unreadable scribbles becoming text, warped hands, clutter",
+    "tip": "A metaphor shot can explain a workflow without screen recording."
+  },
+  {
+    "id": "product-lamp-24",
+    "title": "Lamp Changes the Room",
+    "category": "Product",
+    "useCase": "Home product",
+    "duration": "12s",
+    "aspect": "9:16",
+    "tags": [
+      "home",
+      "lamp",
+      "mood"
+    ],
+    "prompt": "A minimalist floor lamp in a dim living room slowly warms from cool white to golden light, shadows soften across a sofa and bookshelf, a cat stretches in the new pool of light, camera remains still, cozy evening mood, premium home product film, no text.",
+    "negative": "flickering light, changing furniture, extra animals, logo",
+    "tip": "A locked camera makes lighting change feel intentional."
+  }
+]
