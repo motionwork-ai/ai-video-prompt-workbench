@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Browse, search, filter, favorite, and copy original AI video prompts for solo creators.">
+  <title>AI Video Prompt Workbench</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="hero">
+    <nav aria-label="Primary">
+      <a class="brand" href="./" aria-label="AI Video Prompt Workbench home"><span aria-hidden="true">▶</span> MotionWork</a>
+      <a href="#library">Prompt library</a>
+      <a href="#guide">Prompt guide</a>
+    </nav>
+    <div class="hero-grid">
+      <div>
+        <p class="eyebrow">For solo creators</p>
+        <h1>Find a shot. Copy the prompt. Make the video.</h1>
+        <p class="lede">A fast, private, no-account workbench with original AI video prompts for products, food, travel, drama, dance, and tutorials.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#library">Browse prompts</a>
+          <button class="button" id="randomPrompt" type="button">Surprise me</button>
+        </div>
+      </div>
+      <aside class="stats" aria-label="Library statistics">
+        <div><strong id="statPrompts">24</strong><span>original prompts</span></div>
+        <div><strong>6</strong><span>creator categories</span></div>
+        <div><strong>0</strong><span>accounts or tracking</span></div>
+      </aside>
+    </div>
+  </header>
+
+  <main id="library">
+    <section class="toolbar" aria-label="Prompt filters">
+      <label class="search">
+        <span>Search prompts</span>
+        <input id="search" type="search" placeholder="Try: coffee, dance, product, steam…" autocomplete="off">
+      </label>
+      <label>
+        <span>Aspect</span>
+        <select id="aspect"><option value="">All aspects</option><option>9:16</option><option>16:9</option></select>
+      </label>
+      <label>
+        <span>Duration</span>
+        <select id="duration"><option value="">All durations</option><option>8s</option><option>10s</option><option>12s</option><option>15s</option></select>
+      </label>
+      <label class="check"><input id="favoritesOnly" type="checkbox"> Favorites only</label>
+    </section>
+
+    <div class="category-row" id="categories" aria-label="Categories"></div>
+    <p class="result-count" id="resultCount" role="status" aria-live="polite"></p>
+    <section class="grid" id="promptGrid" aria-label="Prompt results"></section>
+    <section class="empty" id="emptyState" hidden>
+      <h2>No prompts match those filters.</h2>
+      <p>Try a shorter search or clear the category.</p>
+      <button class="button primary" id="clearFilters" type="button">Clear filters</button>
+    </section>
+
+    <section class="guide" id="guide">
+      <p class="eyebrow">Prompt guide</p>
+      <h2>A reliable five-part shot formula</h2>
+      <ol>
+        <li><strong>Subject:</strong> one clear person, product, or place.</li>
+        <li><strong>Action:</strong> one readable motion, not five competing events.</li>
+        <li><strong>Camera:</strong> framing plus one movement such as push-in, orbit, or tracking.</li>
+        <li><strong>Light and mood:</strong> time of day, light direction, and emotional tone.</li>
+        <li><strong>Guardrails:</strong> no text, no logo, no extra limbs, or other failure modes to avoid.</li>
+      </ol>
+    </section>
+  </main>
+
+  <footer>
+    <p>Built by MotionWork. Original sample prompts are MIT licensed. No analytics, accounts, or external API calls.</p>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="data/prompts.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

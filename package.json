@@ -1,0 +1,1 @@
+{"description":"Browse, search, filter, favorite, and copy original AI video prompts for solo creators.","license":"MIT","name":"ai-video-prompt-workbench","private":true,"scripts":{"serve":"python3 -m http.server 4173","test":"node tests/validate.mjs"},"type":"module","version":"0.1.0"}
